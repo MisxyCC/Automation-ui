@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@theme {
+  /* --- Colors: แปลงจาก hex code --- */
+  /* ของเดิม (Login Theme) */
+  --color-primary: #9333ea;
+  --color-secondary: #f58220;
+
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101822;
+
+  --color-card-dark: #1a2634;
+  --color-input-dark: #233040;
+  --color-border-dark: #324867;
+
+  /* เพิ่มใหม่ (Onboarding Theme) */
+  --color-primary-soft: #f3e8ff;
+  --color-accent-pink: #f472b6;
+  --color-accent-blue: #60a5fa;
+  --color-accent-yellow: #fbbf24;
+  --color-background-playful: #fdfcf7;
+  --color-text-main: #374151;
+
+  /* --- Fonts --- */
+  /* ไม่ต้องใส่ array แบบ JS ใช้ string ปกติได้เลย */
+  --font-display: 'Fredoka', 'Lexend', sans-serif;
+  --font-body: 'Lexend', 'Noto Sans', sans-serif;
+
+  /* --- Border Radius --- */
+  --radius-bubble: 2rem;
+  --radius-xl: 1.5rem; /* Override ค่า default ของ xl */
+  --radius-2xl: 2.5rem; /* Override ค่า default ของ 2xl */
+
+  /* --- Box Shadows --- */
+  --shadow-playful: 0 10px 0px 0px rgba(147, 51, 234, 0.1);
+  --shadow-floating: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+/* ตั้งค่า Dark Mode เป็นแบบ Class */
+@variant dark (&:where(.dark, .dark *));
